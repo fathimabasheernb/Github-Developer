@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --jet-black: #0A0A0A;
+  --cerulean: #007BA7;
+  --neon-rose: #FF2D95;
+
+  --background: #F5F8FA;
+  --surface: #FFFFFF;
+  --text-primary: #0A0A0A;
+  --text-secondary: #64748B;
+  --border: #DCE5EA;
+}
+
+.dark {
+  --background: #0A0A0A;
+  --surface: #151515;
+  --text-primary: #FFFFFF;
+  --text-secondary: #A1A1AA;
+  --border: #292929;
+}
